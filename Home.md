@@ -1,2 +1,2 @@
 Welcome to the LearnWebhookTest wiki!
-Let's play with az-204
+Let's play with az-204, just added webhook for Azure HttpTrigger function!
